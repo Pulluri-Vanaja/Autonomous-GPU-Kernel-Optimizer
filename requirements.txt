@@ -1,0 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.14.1+cu132
+triton-windows==3.8.0.post29
+numpy==2.5.5
+pytest==9.2.0
