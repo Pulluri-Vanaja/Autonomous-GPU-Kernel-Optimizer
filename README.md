@@ -1,4 +1,4 @@
-# Autonomous GPU Kernel Optimizer
+﻿# Autonomous GPU Kernel Optimizer
 
 An adaptive GPU kernel optimization system built using **Python, NVIDIA CUDA, PyTorch, and Triton**. The project benchmarks different GPU kernel configurations, identifies efficient block sizes, stores experiment results in SQLite, and reuses previously learned configurations for future workloads.
 
@@ -89,10 +89,10 @@ Autonomous_GPU_Kernel_Optimizer/
 │   ├── block_size_experiment.py
 │   ├── check_multiply_configs.py
 │   ├── compare_multiply_blocks.py
-│   ├── evaluate_multiply_nearest.py
 │   ├── evaluate_multiply_optimizer.py
 │   ├── experiment_db.py
 │   ├── experiment_results.db
+│   ├── view_best_configuration.py
 │   └── view_experiments.py
 │
 ├── tests/
